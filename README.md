@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Global-Background-Screening/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Background-Screening?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Background-Screening/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Background-Screening?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -57,45 +57,45 @@ Whether you are building a **self-hosted, privacy-first background check pipelin
 
 ## 🏠 Open-Source Self-Hosted Platforms
 
-*Complete or near-complete platforms designed to be self-hosted as privacy-first alternatives to commercial screening infrastructure, sorted descending by GitHub stars.*
+*Complete or near-complete platforms designed to be self-hosted as privacy-first alternatives to commercial screening infrastructure, sorted descending by GitHub_Stars.*
 
-- **SpiderFoot** [![GitHub stars](https://img.shields.io/github/stars/smicallef/spiderfoot?style=social&color=white)](https://github.com/smicallef/spiderfoot/stargazers) — Open-source OSINT automation platform. Widely used for gathering publicly available intelligence and studied as a basis for GDPR-compliant background checking tools in academic research.
+- **SpiderFoot** [![GitHub_Stars](https://img.shields.io/github/stars/smicallef/spiderfoot?style=social&color=white)](https://github.com/smicallef/spiderfoot/stargazers) — Open-source OSINT automation platform. Widely used for gathering publicly available intelligence and studied as a basis for GDPR-compliant background checking tools in academic research.
   `https://github.com/smicallef/spiderfoot`
 
-- **Ballerine** [![GitHub stars](https://img.shields.io/github/stars/ballerine-io/ballerine?style=social&color=white)](https://github.com/ballerine-io/ballerine/stargazers) — Open-source infrastructure for identity and risk management. Provides KYC/KYB UI flows, case management dashboard, provider integrations, and a rule engine for decisioning.
+- **Ballerine** [![GitHub_Stars](https://img.shields.io/github/stars/ballerine-io/ballerine?style=social&color=white)](https://github.com/ballerine-io/ballerine/stargazers) — Open-source infrastructure for identity and risk management. Provides KYC/KYB UI flows, case management dashboard, provider integrations, and a rule engine for decisioning.
   `https://github.com/ballerine-io/ballerine`
 
-- **WeIdentity** [![GitHub stars](https://img.shields.io/github/stars/WeBankBlockchain/WeIdentity?style=social&color=white)](https://github.com/WeBankBlockchain/WeIdentity/stargazers) — Consortium-focused decentralized digital identity (DID) and W3C Verifiable Credentials solution for privacy-preserving KYC architecture.
+- **WeIdentity** [![GitHub_Stars](https://img.shields.io/github/stars/WeBankBlockchain/WeIdentity?style=social&color=white)](https://github.com/WeBankBlockchain/WeIdentity/stargazers) — Consortium-focused decentralized digital identity (DID) and W3C Verifiable Credentials solution for privacy-preserving KYC architecture.
   `https://github.com/WeBankBlockchain/WeIdentity`
 
 ---
 
 ## 🧩 Open-Source Frameworks, Libraries & Building Blocks
 
-*Libraries, SDKs, and microservices providing computational primitives for self-hosted screening, biometrics, and verification workflows, sorted descending by GitHub stars.*
+*Libraries, SDKs, and microservices providing computational primitives for self-hosted screening, biometrics, and verification workflows, sorted descending by GitHub_Stars.*
 
-- **FaceRecognition-Android** [![GitHub stars](https://img.shields.io/github/stars/kby-ai/FaceRecognition-Android?style=social&color=white)](https://github.com/kby-ai/FaceRecognition-Android/stargazers) — On-device Android SDK for face recognition, matching, identification, and anti-spoofing liveness detection in eKYC workflows.
+- **FaceRecognition-Android** [![GitHub_Stars](https://img.shields.io/github/stars/kby-ai/FaceRecognition-Android?style=social&color=white)](https://github.com/kby-ai/FaceRecognition-Android/stargazers) — On-device Android SDK for face recognition, matching, identification, and anti-spoofing liveness detection in eKYC workflows.
   `https://github.com/kby-ai/FaceRecognition-Android`
 
-- **ID-Card-Passport-Recognition-Android (MiniAiLive)** [![GitHub stars](https://img.shields.io/github/stars/MiniAiLive/ID-Card-Passport-Recognition-Android?style=social&color=white)](https://github.com/MiniAiLive/ID-Card-Passport-Recognition-Android/stargazers) — Android SDK for ID document OCR (passports, driver's licenses, national IDs), barcode scanning, and NFC chip reading.
+- **ID-Card-Passport-Recognition-Android (MiniAiLive)** [![GitHub_Stars](https://img.shields.io/github/stars/MiniAiLive/ID-Card-Passport-Recognition-Android?style=social&color=white)](https://github.com/MiniAiLive/ID-Card-Passport-Recognition-Android/stargazers) — Android SDK for ID document OCR (passports, driver's licenses, national IDs), barcode scanning, and NFC chip reading.
   `https://github.com/MiniAiLive/ID-Card-Passport-Recognition-Android`
 
-- **ID-Card-Passport-Recognition-SDK-Android (FaceOnLive)** [![GitHub stars](https://img.shields.io/github/stars/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android?style=social&color=white)](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android/stargazers) — Mobile SDK supporting automated on-device OCR and passport MRZ parsing for onboarding and KYC.
+- **ID-Card-Passport-Recognition-SDK-Android (FaceOnLive)** [![GitHub_Stars](https://img.shields.io/github/stars/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android?style=social&color=white)](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android/stargazers) — Mobile SDK supporting automated on-device OCR and passport MRZ parsing for onboarding and KYC.
   `https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android`
 
-- **BackgroundChecker** [![GitHub stars](https://img.shields.io/github/stars/Bornlex/BackgroundChecker?style=social&color=white)](https://github.com/Bornlex/BackgroundChecker/stargazers) — Lightweight CLI tool for HR and compliance teams to cross-reference candidate educational backgrounds and CV claims against public data.
+- **BackgroundChecker** [![GitHub_Stars](https://img.shields.io/github/stars/Bornlex/BackgroundChecker?style=social&color=white)](https://github.com/Bornlex/BackgroundChecker/stargazers) — Lightweight CLI tool for HR and compliance teams to cross-reference candidate educational backgrounds and CV claims against public data.
   `https://github.com/Bornlex/BackgroundChecker`
 
-- **CandiSift** [![GitHub stars](https://img.shields.io/github/stars/confused-ai/candisift?style=social&color=white)](https://github.com/confused-ai/candisift/stargazers) — Self-hostable AI resume screening and ATS with CV parsing, hard filters, and bias-audited ranking. Privacy-first, offline-capable, FastAPI.
+- **CandiSift** [![GitHub_Stars](https://img.shields.io/github/stars/confused-ai/candisift?style=social&color=white)](https://github.com/confused-ai/candisift/stargazers) — Self-hostable AI resume screening and ATS with CV parsing, hard filters, and bias-audited ranking. Privacy-first, offline-capable, FastAPI.
   `https://github.com/confused-ai/candisift`
 
-- **Idenqa** [![GitHub stars](https://img.shields.io/github/stars/Mujhtech/idenqa?style=social&color=white)](https://github.com/Mujhtech/idenqa/stargazers) — Apache-2.0 open-source identity-verification core. Self-hosted and provider-neutral, with evidence collection, deterministic policy evaluation, explainable decisions, and audit trails.
+- **Idenqa** [![GitHub_Stars](https://img.shields.io/github/stars/Mujhtech/idenqa?style=social&color=white)](https://github.com/Mujhtech/idenqa/stargazers) — Apache-2.0 open-source identity-verification core. Self-hosted and provider-neutral, with evidence collection, deterministic policy evaluation, explainable decisions, and audit trails.
   `https://github.com/Mujhtech/idenqa`
 
-- **TruthHire** [![GitHub stars](https://img.shields.io/github/stars/javvadivijayprasad/TruthHire?style=social&color=white)](https://github.com/javvadivijayprasad/TruthHire/stargazers) — API-first employment-fraud screening service with a deterministic timeline-impossibility engine and pluggable OSINT signal layer. MIT licensed.
+- **TruthHire** [![GitHub_Stars](https://img.shields.io/github/stars/javvadivijayprasad/TruthHire?style=social&color=white)](https://github.com/javvadivijayprasad/TruthHire/stargazers) — API-first employment-fraud screening service with a deterministic timeline-impossibility engine and pluggable OSINT signal layer. MIT licensed.
   `https://github.com/javvadivijayprasad/TruthHire`
 
-- **Jobchain** [![GitHub stars](https://img.shields.io/github/stars/ducks/jobchain?style=social&color=white)](https://github.com/ducks/jobchain/stargazers) — Verifiable employment credentials using W3C Verifiable Credentials and Ed25519 signatures via DNS-hosted public keys. No blockchain, no platform. MIT licensed.
+- **Jobchain** [![GitHub_Stars](https://img.shields.io/github/stars/ducks/jobchain?style=social&color=white)](https://github.com/ducks/jobchain/stargazers) — Verifiable employment credentials using W3C Verifiable Credentials and Ed25519 signatures via DNS-hosted public keys. No blockchain, no platform. MIT licensed.
   `https://github.com/ducks/jobchain`
 
 - **Ununseptium** — Enterprise-grade Python library for KYC automation and AML monitoring, including identity verification, document processing, sanctions screening, and entity resolution. Apache-2.0 licensed.
@@ -112,7 +112,7 @@ Contributions are welcome! If you know of an open-source background screening to
 
 **Guidelines:**
 - Open-source tools are prioritized.
-- Include a brief description, the repository or package link, and the star badge if hosted on GitHub.
+- Include a brief description, the repository or package link, and the Stars_Badge if hosted on GitHub.
 - Ensure the tool is actively maintained or has meaningful working code.
 
 ---
